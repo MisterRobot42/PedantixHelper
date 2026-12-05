@@ -1,49 +1,19 @@
-# PedantixHelper - Speed Up Your Pedantix Gameplay (Semi-Automatically!)
+# PedantixHelper
 
-PedantixHelper is a handy Tampermonkey script that automatically fills in basic/common words in the Pedantix game to help you get started faster.
+**Français** · [English](README.en.md)
 
-🕒⚡ Stop wasting time with obvious guesses — jump straight to the fun part! 🚀
+Je commençais toutes mes parties de [Pédantix](https://pedantix.certitudes.org/) par les mêmes mots, alors j’ai écrit un script pour les saisir à ma place. Il propose 100 mots courants, un par un, et attend la réponse du jeu avant de passer au suivant.
 
-## What is Pedantix ?
+## 🛠️ Installation
 
-**Pedantix** is an online game where players try to guess the title of a hidden Wikipedia article by finding words that appear in the text. As correct words are guessed, parts of the article are gradually revealed.
+1. Installe [Violentmonkey](https://violentmonkey.github.io/) ou [Tampermonkey](https://www.tampermonkey.net/) dans ton navigateur.
+2. Copie le contenu de [`pedantixHelper.js`](pedantixHelper.js) dans un nouveau script et enregistre-le. Si tu as déjà PedantixHelper, remplace le code de ton script actuel.
+3. Ouvre Pédantix. Le script démarre dès que le jeu est prêt.
 
-## Features
+Clique sur **Arrêter** à tout moment pour interrompre la liste.
 
-* ⚙️ Semi-automatically submits common/basic words to accelerate the early game
-* 🎯 Lets players focus on more challenging and meaningful guesses
-* 🧩 Simple setup with Tampermonkey (works on all major browsers)
+## 📋 Liste de mots
 
-## Installation
+Les mots viennent de [`pedantix_mots`, le projet d’Anthony Jungmann](https://github.com/AnthonyJungmann/pedantix_mots/blob/d27ea8fab81d72926d71c0dab8ea5d660f183fb5/mots.txt), qui les classe par fréquence dans les introductions Wikipédia des anciennes grilles. La liste est intégrée au script.
 
-1. Install the Tampermonkey extension for your browser:
-    * [Chrome](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
-    * [Firefox](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/)
-    * [Safari](https://apps.apple.com/us/app/tampermonkey/id1482490089)
-    * [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)
-
-1. Click on the Tampermonkey icon in your browser and select "Create a new script."
-
-1. Copy and paste the provided JavaScript code into the new script.
-
-1. Save the script by clicking on the "Save" icon in the Tampermonkey editor.
-
-1. Go to the [Pedantix game site](https://pedantix.certitudes.org).  
-   The script will start auto-filling the input field with basic words.  
-   👉 **Just press and hold the Enter key** to submit the guesses.
-
-## Usage
-
-- The script runs automatically whenever you visit the Pedantix site.
-- Enable or disable it from the Tampermonkey menu.
-- ⚠️ **Submission is not fully automatic** — just **hold Enter** to trigger each guess one after another.
-
-
-## Contributing
-
-Contributions are welcome!  
-Feel free to open issues or submit pull requests for improvements, features, or bug reports.
-
-## Licence 
-
-This project is licensed under the **MIT License**.
+[Licence MIT](LICENSE)
